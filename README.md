@@ -54,11 +54,11 @@ This programming technique combines user interaction with visual and auditory fe
 For the final collaborative project, I plan to focus on the User Input mechanic.
 
 My responsibilities may include:
-- interaction design
-- mouse and keyboard controls
-- user-triggered flower generation
-- visual feedback systems
-- interactive particle effects
+- Interaction design between users and dynamic garden environment
+- Mouse and keyboard controls
+- User-triggered flower generation
+- Visual feedback systems
+- Interactive particle effects
 
 The goal is to create a meaningful relationship between the user and the digital environment.
 
